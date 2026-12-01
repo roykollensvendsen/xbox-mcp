@@ -19,7 +19,7 @@ dependencies = [
 xbox-mcp = "xbox_mcp.cli:main"
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.13", "mypy>=1.11"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.17.6", "mypy>=1.11"]
 
 # One source for the version: the Git tag. A literal here would drift from it.
 [tool.hatch.version]
