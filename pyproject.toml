@@ -11,7 +11,7 @@ license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
 dynamic = ["version"]
 dependencies = [
-    "mcp>=2.3",
+    "mcp>=2.4.1",
     "python-xbox==0.4.0",
 ]
 
